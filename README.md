@@ -27,6 +27,7 @@ Nothing here is financial advice. Always download wallets from the official site
 - [Seed phrases explained](https://tokenalphabet.com/blog/seed-phrases-explained-the-wallet-backup-behind-every-key-you-own) - The backup behind every key you own.
 - [Hot wallet vs cold wallet](https://tokenalphabet.com/blog/hot-wallet-vs-cold-wallet-which-is-safer-for-your-crypto) - Which is safer for your crypto.
 - [Cold wallets explained](https://tokenalphabet.com/blog/cold-wallet-explained-how-hardware-wallets-actually-protect-your-crypto) - How hardware wallets actually protect your crypto.
+- [Crypto security in 2027](https://tokenalphabet.com/blog/crypto-security-in-2027-why-self-custody-requires-more-than-a-hardware-wallet) - Why self-custody takes more than a hardware wallet.
 
 ## Hardware wallets
 
@@ -83,6 +84,13 @@ Wallets that need several approvals (for example 2 of 3 keys) before a transacti
 
 - [Revoke.cash](https://revoke.cash/) - Check and revoke token approvals across 80+ networks.
 - [Etherscan Token Approval Checker](https://etherscan.io/tokenapprovalchecker) - Review and revoke token approvals on Ethereum.
+
+Most wallet losses come from a signature, not a broken device. Read these before you approve anything:
+
+- [Unlimited token approvals explained](https://tokenalphabet.com/blog/unlimited-token-approvals-explained-the-hidden-risk-in-every-wallet) - Why an old approval can still move your tokens and how to clean it up.
+- [Wallet drainers explained](https://tokenalphabet.com/blog/wallet-drainers-explained-how-one-signature-can-empty-your-wallet) - How one signature can empty a wallet.
+- [Crypto phishing explained](https://tokenalphabet.com/blog/crypto-phishing-explained-how-attackers-steal-wallets-without-hacking-them) - How attackers take wallets without hacking them.
+- [Common Web3 attacks and how to avoid them](https://tokenalphabet.com/blog/how-to-protect-your-crypto-from-the-most-common-web3-attacks) - Practical defenses against the usual tricks.
 
 ## Comparisons
 
